@@ -1,6 +1,6 @@
 Dungeon Slasher Skin Tool (unofficial, not affiliated with 96Percent)
 
-Needs Python 3.10+. Windows: double-click run.bat. Linux: ./run.sh (needs Tk).
+Needs Python 3.10+. Windows: double-click run.bat. Linux: sh run.sh (needs Tk).
 
 1. Check the game folder.
 2. Tick categories, Export. 
